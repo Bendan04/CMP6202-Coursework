@@ -1,2 +1,19 @@
 # CMP6202-Coursework
-My coursework for my module CMP6202 Ai and Machine learning with the correct folder structure and content.
+
+## Project aim
+
+This repository contains my CMP6202 AI and Machine Learning practice work.
+
+## Week 1
+
+- Loaded the Iris dataset
+- Identified features and target
+- Trained a first Decision Tree classifier
+- Evaluated the model using accuracy and a confusion matrix
+
+## Tools
+
+- Python
+- Pandas
+- scikit-learn
+- Matplotlib
