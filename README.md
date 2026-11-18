@@ -56,3 +56,23 @@ This repository contains my CMP6202 AI and Machine Learning practice work.
 * scikit-learn
 * imbalanced-learn
 * GitHub
+
+## Week 4
+
+* Loaded Heart Disease dataset
+* Encoded categorical variables
+* Trained several classififers
+* Compared training and test accurancy between them
+* Overfitting and underfitting for decision tree
+* Calculated accuracy, precision, recall and F1 scores
+
+## Tools
+
+* Python
+* Google Colab / Visual Studio Code
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* scikit-learn
+* GitHub
