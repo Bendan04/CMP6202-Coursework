@@ -93,3 +93,19 @@ This repository contains my CMP6202 AI and Machine Learning practice work.
 * NumPy
 * Matplotlib
 * scikit-learn
+
+## Week 6
+
+* Clearly defined which problem was classification or regression
+* Split the dataset for training and testing
+* LabelEncoded text columns into numbers
+* Used KFold for regression and StratifiedKFold for classification
+* Built A-Z heart disease and california housing models and applied classifcation to breast cancer dataset
+
+## Tools
+
+* Python
+* Pandas
+* scikit-learn
+* NumPy
+* Matplotlib
