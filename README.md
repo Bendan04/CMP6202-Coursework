@@ -76,3 +76,20 @@ This repository contains my CMP6202 AI and Machine Learning practice work.
 * Seaborn
 * scikit-learn
 * GitHub
+
+## Week 5
+
+* Loaded California Housing dataset
+* Predicted house values
+* Mean-value baseline
+* Compaired several models against each other
+* Saw that the house prices are actually capped at 500k in the dataset
+* Explained how the price capping can influence model predictions
+
+## Tools
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* scikit-learn
