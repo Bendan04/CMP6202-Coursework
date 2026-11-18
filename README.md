@@ -96,6 +96,21 @@ This repository contains my CMP6202 AI and Machine Learning practice work.
 
 ## Week 6
 
+* Revised machine learning workflow
+* Revised baseline
+* Additional pieces on data leakage
+* Revised scaling and balancing techniques
+
+## Tools
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* scikit-learn
+
+## Week 7
+
 * Clearly defined which problem was classification or regression
 * Split the dataset for training and testing
 * LabelEncoded text columns into numbers
