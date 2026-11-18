@@ -35,3 +35,24 @@ This repository contains my CMP6202 AI and Machine Learning practice work.
 * Matplotlib
 * scikit-learn
 * GitHub
+
+## Week 3
+
+* Loaded Titanic dataset
+* Used Pandas, Seaborn and Matplotlib for data analysis
+* Identified the "survived" target
+* Created histograms, boxplots and count plots
+* Created a correlation heatmap
+* Used SMOTE and Tomek Links to resample data
+
+## Tools
+
+* Python
+* Google Colab / Visual Studio Code
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* scikit-learn
+* imbalanced-learn
+* GitHub
