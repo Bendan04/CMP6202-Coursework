@@ -132,10 +132,14 @@ This repository contains my CMP6202 AI and Machine Learning practice work.
 * Built A-Z disease model for binary classification
 * Used matplotlib for visualsation
 
-**Tools**
+## Tools
 
 * Python
 * Pandas
 * scikit-learn
 * NumPy
 * Matplotlib
+
+## Week 9
+
+## Tools
