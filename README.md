@@ -1,8 +1,17 @@
 # CMP6202-Coursework
 
-## Project Aim
+## Project Overview
 
-This repository contains my CMP6202 AI and Machine Learning practice work.
+This repository contains my CMP6202 AI and Machine Learning work. The way this is ran is by downloading the "requirements.txt" file in the terminal using "pip install -r ./requirements.txt" if you open the terminal within the "main.ipynb". Once the librarires are installed, you can simply click the "Run All" button at the top of the file in "main.ipynb". **PLEASE NOTE THERE IS AN ISSUE.** I would say there is about a 50/50 chance that the file when ran does encounter an error, I have spent countless hours trying to solve this issue to no avail. Due to time constraints on this project I have had to leave it in for the forseeable future. As I previously mentioned though, this only happens about half the time so if no issue arises then please ignore this but if one does I would be ever so grateful if this could be overlooked and reran once or twice because the code does work but just not every time. Thank you for understanding my dilemma.
+
+## Tools used During Development
+
+* VS Code for main development of code and overall viewing of databases.
+* Python 3.8 was the main python version used to develop this work.
+* VS Code addons were used during this report, e.g, SQLite3 Editor for database viewing, git/github control for version control, ipynb support for support of the file type in VS Code.
+* Github/Github Desktop was used for version control, along with git for some minor fixes along the way.
+
+Week by week breakdown of what was done in each lab sessions.
 
 ## Week 1
 
@@ -139,7 +148,3 @@ This repository contains my CMP6202 AI and Machine Learning practice work.
 * scikit-learn
 * NumPy
 * Matplotlib
-
-## Week 9
-
-## Tools
