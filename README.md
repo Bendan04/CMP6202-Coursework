@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This repository contains my CMP6202 AI and Machine Learning work. The way this is ran is by downloading the "requirements.txt" file in the terminal using "pip install -r ./requirements.txt" if you open the terminal within the "main.ipynb". Once the librarires are installed, you can simply click the "Run All" button at the top of the file in "main.ipynb". **PLEASE NOTE THERE IS AN ISSUE.** I would say there is about a 50/50 chance that the file when ran does encounter an error, I have spent countless hours trying to solve this issue to no avail. Due to time constraints on this project I have had to leave it in for the forseeable future. As I previously mentioned though, this only happens about half the time so if no issue arises then please ignore this but if one does I would be ever so grateful if this could be overlooked and reran once or twice because the code does work but just not every time. Thank you for understanding my dilemma.
+This repository contains my CMP6202 AI and Machine Learning work. The way this is ran is by downloading the "requirements.txt" file in the terminal using "pip install -r ./requirements.txt" if you open the terminal within the "main.ipynb". Once the librarires are installed, you can simply click the "Run All" button at the top of the file in "main.ipynb".
 
 ## Tools used During Development
 
